@@ -3,4 +3,4 @@
 
 ## Flint & Steel+ Recipe
 The recipe for a Flint & Steel+ is just 1 Iron block and 1 Flint in any order, or shape
-[](https://bluenightfury46.dev/papermc/Recipe.png)
+(https://bluenightfury46.dev/papermc/Recipe.png)
